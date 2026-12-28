@@ -1,0 +1,13 @@
+{
+    "contract_id": "bodhi.nexus-vault.v1",
+    "genesis_root": "100048777766367/contract",
+    "derived_node": "100048777766367/nexus-vault",
+    "clan": "NEXUS_ECONOMIC_VAULT",
+    "role": "NEXUS_SOVEREIGN_MERKLE_VAULT",
+    "rules": {
+        "zero_pii": true,
+        "accounting_isolation": true,
+        "tamper_evident_hash_chain": true,
+        "xor_inversion_invariant": true
+    }
+}

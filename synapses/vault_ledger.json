@@ -1,0 +1,32 @@
+{
+    "schema": "bodhi.nexus-vault.ledger.v1",
+    "entries": [
+        {
+            "epoch": 1,
+            "timestamp": 1798418364,
+            "updated_utc": "2026-12-28 00:39 UTC",
+            "prev_hash": "000000000000000000000000",
+            "block_hash": "6087ac4f8d906af5805bd90f93981dadd3c37a455f42c50831822f4e8fd689e8a115f13facada683b35080bce878a306f51f142e6d72d38d53aa2fbf6fb05bf4",
+            "anchors": [
+                {
+                    "repo": "nexus-14",
+                    "cid": "84142051700af6f921d8699c7d07a70e",
+                    "epoch": 200,
+                    "status": "live"
+                },
+                {
+                    "repo": "vault",
+                    "cid": "4fc542cfa532c30e97daa66bbacb78ce",
+                    "epoch": 17,
+                    "status": "live"
+                },
+                {
+                    "repo": "atlas",
+                    "cid": "01462478d8bec2deaf8b6ec7640cab6f",
+                    "epoch": 166,
+                    "status": "live"
+                }
+            ]
+        }
+    ]
+}
