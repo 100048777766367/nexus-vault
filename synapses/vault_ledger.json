@@ -189,6 +189,33 @@
                     "status": "live"
                 }
             ]
+        },
+        {
+            "epoch": 8,
+            "timestamp": 1798668909,
+            "updated_utc": "2026-12-30 22:15 UTC",
+            "prev_hash": "4e67f0e23da41f5540869b31",
+            "block_hash": "1950f7592fd8ae93ff7a100b7da1bb2b8030f1e53d8cb863e5c8425fc604637939f6304046782602f0341bea03f7009084bc4c608dc8d3bccfe72015c6cf6324",
+            "anchors": [
+                {
+                    "repo": "nexus-14",
+                    "cid": "b0fd48d4c733439f9c56dd2a00482979",
+                    "epoch": 208,
+                    "status": "live"
+                },
+                {
+                    "repo": "vault",
+                    "cid": "4fc542cfa532c30e97daa66bbacb78ce",
+                    "epoch": 17,
+                    "status": "live"
+                },
+                {
+                    "repo": "atlas",
+                    "cid": "5e6977013a57fc4adae5a43eabf7987f",
+                    "epoch": 176,
+                    "status": "live"
+                }
+            ]
         }
     ]
 }
