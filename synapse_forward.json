@@ -1,9 +1,9 @@
 {
     "contract": "bodhi.nexus-vault.v1",
     "identity": "100048777766367/nexus-vault",
-    "epoch": 13,
-    "timestamp": 1798842066,
-    "ledger_height": 13,
-    "cid": "ea273f72d05fcb380811112f43d031a1cb04875be5121da3d5b2a6eb96a2da36da711ac890a861c93389c462d896e51d44b45ed27883e4b27e8850a2ba27ae5a",
+    "epoch": 14,
+    "timestamp": 1798872454,
+    "ledger_height": 14,
+    "cid": "fd89401ccf7a72cac1262a361e5bf611d8c3b426a40673ff2a0accf5d177483e8afd32f9295784f748406249f1fa546fbcd3c9dd754e1afc9360848f05d216b7",
     "proof": "SHAKE256_HASH_CHAIN_AND_XOR_VALID"
 }
